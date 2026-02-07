@@ -6,6 +6,10 @@ class Arithmatic:
     def sub(self,a,b):
         print(a-b)
 
+    def mult(self,a,b):
+        print(a*b)
+
 obj = Arithmatic()
 obj.add(1,7)
 obj.sub(2,3)
+obj.mult(3,4)
